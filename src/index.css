@@ -1,19 +1,19 @@
 /* ============================================================
    AnansiWriter — Global Stylesheet
-   Premium Dark UI Theme
+   Anansi Creation Studio — Mission Control unified theme (Forge/Gallery/Composer tokens)
    ============================================================ */
 
 :root {
-  --color-bg: #09090b;
-  --color-surface: #18181b;
-  --color-surface-hover: #27272a;
-  --color-border: #3f3f46;
-  --color-text: #f4f4f5;
-  --color-text-muted: #a1a1aa;
+  --color-bg: #17141f;
+  --color-surface: #221d30;
+  --color-surface-hover: #2a2438;
+  --color-border: #3d3552;
+  --color-text: #f2eef8;
+  --color-text-muted: #b9b0cc;
 
-  --color-accent: #8b5cf6;
-  --color-accent-hover: #a78bfa;
-  --color-accent-transparent: rgba(139, 92, 246, 0.15);
+  --color-accent: #e8a33d;
+  --color-accent-hover: #7fd1c0;
+  --color-accent-transparent: rgba(232, 163, 61, 0.15);
 
   --color-success: #10b981;
   --color-success-bg: rgba(16, 185, 129, 0.1);
